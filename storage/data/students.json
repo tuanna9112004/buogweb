@@ -1,39 +1,66 @@
 [
   {
-    "name": "DJ/PRODUCER NIX",
-    "photo": "/media/students/images/25f3c964-87da-4035-9c9f-9f1315d12ebf.webp",
+    "name": "DJ RIO - GERMANY - 🇩🇪",
+    "photo": "/media/students/images/121292f9-bbb7-46c9-b75a-d572a0c9b020.webp",
     "published": true,
-    "sortOrder": 1,
-    "id": "fcb994cf-7c05-47f3-b4f3-2b38c362d8d0",
-    "createdAt": "2026-10-13T06:17:43.462Z",
-    "updatedAt": "2026-10-13T06:17:43.462Z"
+    "sortOrder": 2,
+    "id": "10ee3746-4e0c-462b-8123-28c017f12a16",
+    "createdAt": "2026-10-13T06:22:35.321Z",
+    "updatedAt": "2026-10-30T02:53:20.514Z"
   },
   {
-    "name": "DJ/PRODUCER KNV",
-    "photo": "/media/students/images/7c4f40a7-3d80-440a-889e-69713336fc94.webp",
+    "name": "DJ/PRODUCER D.HY -  🇩🇪",
+    "photo": "/media/students/images/8f2f8107-300b-4daf-bc1f-e8107bdb5ef9.webp",
+    "published": true,
+    "sortOrder": 2,
+    "id": "373e558e-7b27-4a28-bca1-e10243b873ef",
+    "createdAt": "2026-10-29T07:39:34.300Z",
+    "updatedAt": "2026-10-30T07:04:51.118Z"
+  },
+  {
+    "name": "DJ QUÂN - 🇹🇼",
+    "photo": "/media/students/images/361ec38a-8294-4e46-9456-baf88dfdbd9d.webp",
     "published": true,
     "sortOrder": 3,
-    "id": "db8fb578-2e34-41f2-9dd2-f0ea9f8bc627",
-    "createdAt": "2026-10-13T06:21:25.130Z",
-    "updatedAt": "2026-10-13T06:21:25.130Z"
+    "id": "3522daf5-9ca0-4fcb-893f-154ebcfc1400",
+    "createdAt": "2026-10-13T06:22:51.087Z",
+    "updatedAt": "2026-10-29T17:01:22.907Z"
   },
   {
-    "name": "DJ EMMY",
+    "name": "DJ/PRODUCER ZENO - 🇲🇴",
+    "photo": "/media/students/images/c7b18754-5369-43de-a0b2-be627d81908a.webp",
+    "published": true,
+    "sortOrder": 3,
+    "id": "50f632c2-3d63-4e3f-bd0a-253385de65e7",
+    "createdAt": "2026-10-13T06:23:29.383Z",
+    "updatedAt": "2026-10-30T02:54:05.342Z"
+  },
+  {
+    "name": "DJ YANGYI (NGÁT) - 🇨🇳",
+    "photo": "/media/students/images/cf1fa390-375e-4049-a515-69af6612240f.webp",
+    "published": true,
+    "sortOrder": 3,
+    "id": "333a5c85-998b-4471-b4b6-959b5c7fd84c",
+    "createdAt": "2026-10-14T02:51:49.785Z",
+    "updatedAt": "2026-10-30T02:53:30.733Z"
+  },
+  {
+    "name": "DJ EMMY (MY)",
     "photo": "/media/students/images/acb670de-22db-4f74-94b5-6b2f4b46e8dc.webp",
     "published": true,
-    "sortOrder": 4,
+    "sortOrder": 5,
     "id": "033e148b-d546-4f07-9815-724860cfcb71",
     "createdAt": "2026-10-13T06:21:42.787Z",
-    "updatedAt": "2026-10-13T06:21:42.787Z"
+    "updatedAt": "2026-10-30T02:33:06.717Z"
   },
   {
-    "name": "DJ DIỆP DUNG",
+    "name": "DJ YIN (DUNG)",
     "photo": "/media/students/images/f71adfc8-7ad6-4b2d-8637-80bf747085af.webp",
     "published": true,
     "sortOrder": 5,
     "id": "03bb753b-a983-4938-bf9c-7687667985eb",
     "createdAt": "2026-10-13T06:22:05.193Z",
-    "updatedAt": "2026-10-14T05:11:36.451Z"
+    "updatedAt": "2026-10-29T16:51:10.581Z"
   },
   {
     "name": "DJ LING NHI",
@@ -43,15 +70,6 @@
     "id": "c12d77e2-dd64-455c-a6fa-f4e1c6c8b97d",
     "createdAt": "2026-10-13T06:57:25.436Z",
     "updatedAt": "2026-10-19T08:28:14.165Z"
-  },
-  {
-    "name": "DJ YANGYI",
-    "photo": "/media/students/images/2f8051a9-52f9-4454-aba6-32c779dcf882.webp",
-    "published": true,
-    "sortOrder": 5,
-    "id": "333a5c85-998b-4471-b4b6-959b5c7fd84c",
-    "createdAt": "2026-10-14T02:51:49.785Z",
-    "updatedAt": "2026-10-19T11:38:23.598Z"
   },
   {
     "name": "DJ LONA",
@@ -72,22 +90,40 @@
     "updatedAt": "2026-10-17T08:54:25.165Z"
   },
   {
-    "name": "DJ RIO FROM BERLIN",
-    "photo": "/media/students/images/4ecb969b-2e07-4ab9-bf2a-143a068ec8a5.webp",
+    "name": "DJ/PRODUCER NIX",
+    "photo": "/media/students/images/25f3c964-87da-4035-9c9f-9f1315d12ebf.webp",
     "published": true,
     "sortOrder": 6,
-    "id": "10ee3746-4e0c-462b-8123-28c017f12a16",
-    "createdAt": "2026-10-13T06:22:35.321Z",
-    "updatedAt": "2026-10-13T06:22:35.321Z"
+    "id": "fcb994cf-7c05-47f3-b4f3-2b38c362d8d0",
+    "createdAt": "2026-10-13T06:17:43.462Z",
+    "updatedAt": "2026-10-29T17:00:54.434Z"
   },
   {
-    "name": "DJ QUÂN FROM JAPAN",
-    "photo": "/media/students/images/ee0e4aeb-3316-46c2-b49d-9fc37aeccc04.webp",
+    "name": "DJ/PRODUCER TRX",
+    "photo": "/media/students/images/a5a4f2d2-e19d-4f67-bc6d-6632f9b9a905.webp",
+    "published": true,
+    "sortOrder": 6,
+    "id": "c4101fb7-5f98-454b-991f-f910b799d003",
+    "createdAt": "2026-11-05T16:38:50.874Z",
+    "updatedAt": "2026-11-06T10:06:03.547Z"
+  },
+  {
+    "name": "DJ/PRODUCER REVIX",
+    "photo": "/media/students/images/8b757f3f-67b2-44f7-bf98-54452ab15840.webp",
     "published": true,
     "sortOrder": 7,
-    "id": "3522daf5-9ca0-4fcb-893f-154ebcfc1400",
-    "createdAt": "2026-10-13T06:22:51.087Z",
-    "updatedAt": "2026-10-13T06:22:51.087Z"
+    "id": "fac975b4-7805-4d42-a927-3a5964a733dd",
+    "createdAt": "2026-10-14T02:46:36.455Z",
+    "updatedAt": "2026-11-05T16:39:26.624Z"
+  },
+  {
+    "name": "DJ/PRODUCER KNV",
+    "photo": "/media/students/images/7c4f40a7-3d80-440a-889e-69713336fc94.webp",
+    "published": true,
+    "sortOrder": 8,
+    "id": "db8fb578-2e34-41f2-9dd2-f0ea9f8bc627",
+    "createdAt": "2026-10-13T06:21:25.130Z",
+    "updatedAt": "2026-11-05T16:39:31.389Z"
   },
   {
     "name": "DJ PUKA",
@@ -108,31 +144,13 @@
     "updatedAt": "2026-10-19T11:22:48.331Z"
   },
   {
-    "name": "DJ/PRODUCER REVIX",
-    "photo": "/media/students/images/8b757f3f-67b2-44f7-bf98-54452ab15840.webp",
-    "published": true,
-    "sortOrder": 9,
-    "id": "fac975b4-7805-4d42-a927-3a5964a733dd",
-    "createdAt": "2026-10-14T02:46:36.455Z",
-    "updatedAt": "2026-10-19T08:28:01.837Z"
-  },
-  {
-    "name": "DJ/PRODUCER ZENO",
-    "photo": "/media/students/images/39218164-cf47-4789-a9c2-fe096d1bdcec.webp",
-    "published": true,
-    "sortOrder": 10,
-    "id": "50f632c2-3d63-4e3f-bd0a-253385de65e7",
-    "createdAt": "2026-10-13T06:23:29.383Z",
-    "updatedAt": "2026-10-13T06:23:29.383Z"
-  },
-  {
-    "name": "DJ/PRODUCER HÙNG",
+    "name": "DJ/PRODUCER GOBLIN",
     "photo": "/media/students/images/6a1f7468-9f72-4e50-bbd7-a13cf8eb3c25.webp",
     "published": true,
     "sortOrder": 11,
     "id": "f7c48efe-a362-4230-b2a4-5d6eea2204ba",
     "createdAt": "2026-10-13T06:23:50.977Z",
-    "updatedAt": "2026-10-14T02:47:43.174Z"
+    "updatedAt": "2026-10-27T07:48:32.859Z"
   },
   {
     "name": "DJ HOÀNG ORANGE",
@@ -153,13 +171,13 @@
     "updatedAt": "2026-10-19T08:27:53.665Z"
   },
   {
-    "name": "DJ TRUNG ĐỨC",
+    "name": "DJ T.DUC",
     "photo": "/media/students/images/1d5b4934-355c-4a43-b406-5c03096011d0.webp",
     "published": true,
     "sortOrder": 13,
     "id": "fb29c9b3-7b61-4d7d-84c8-ece1b312eaeb",
     "createdAt": "2026-10-13T06:25:25.868Z",
-    "updatedAt": "2026-10-19T08:27:09.431Z"
+    "updatedAt": "2026-10-27T07:49:01.859Z"
   },
   {
     "name": "DJ BRUCELEE",
@@ -180,22 +198,22 @@
     "updatedAt": "2026-10-14T04:06:38.660Z"
   },
   {
-    "name": "DJ THÀNH",
+    "name": "DJ TBOOM",
     "photo": "/media/students/images/36b1dd1c-b950-4a69-8cfa-12d02c1a046c.webp",
     "published": true,
     "sortOrder": 15,
     "id": "ea496167-43cd-44ac-aa0a-6cb405de0129",
     "createdAt": "2026-10-19T08:26:55.072Z",
-    "updatedAt": "2026-10-19T08:26:55.072Z"
+    "updatedAt": "2026-10-27T07:48:49.938Z"
   },
   {
-    "name": "DJ VIỆT ANH",
+    "name": "DJ V.ANH",
     "photo": "/media/students/images/324ceb71-a404-419a-a0ac-8dbe2437a987.webp",
     "published": true,
     "sortOrder": 17,
     "id": "1e2172a0-30d5-4b31-9576-ec3328bf86dc",
     "createdAt": "2026-10-14T03:56:01.987Z",
-    "updatedAt": "2026-10-19T11:22:10.426Z"
+    "updatedAt": "2026-10-27T07:48:42.250Z"
   },
   {
     "name": "DJ TÙNG BEO",

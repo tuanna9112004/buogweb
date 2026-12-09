@@ -1,7 +1,262 @@
 [
   {
+    "id": "music-mx4cnr3a-ic3w",
+    "title": "SEXY BACK",
+    "artists": "BUOGS",
+    "audio": "/media/music/audio/abffd59e-d1f3-474c-98dd-58668e58ab51.mp3",
+    "cover": "/media/music/covers/fefee20f-80cb-49b6-8965-130fbab67ba1.webp",
+    "tags": [
+      "vinahouse",
+      "remix"
+    ],
+    "publishDate": "2026-12-01",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-12-01T07:02:35.478Z",
+    "updatedAt": "2026-12-01T07:02:35.478Z"
+  },
+  {
+    "id": "music-mx0h1deb-fpkd",
+    "title": "INNA - LOVE",
+    "artists": "BUOGS x REVIX",
+    "audio": "/media/music/audio/d8685430-e87d-4a87-8170-d8be6f80c4f4.mp3",
+    "cover": "/media/music/covers/35b5ba89-f4a3-46d4-9d26-c01559071d43.webp",
+    "tags": [
+      "vinahouse",
+      "remix"
+    ],
+    "publishDate": "2026-11-28",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-11-28T13:54:04.691Z",
+    "updatedAt": "2026-11-28T13:54:04.691Z"
+  },
+  {
+    "id": "music-mwxijq7p-l67l",
+    "title": "I NEED YOUR LOVE",
+    "artists": "BUOGS X REVIX",
+    "audio": "/media/music/audio/57af40c2-526b-4a85-b8b2-73642e4d812f.mp3",
+    "cover": "/media/music/covers/a79bf846-f7d4-44e5-b6e6-cfc8e9beaae1.webp",
+    "tags": [
+      "vinahouse",
+      "remix"
+    ],
+    "publishDate": "2026-11-26",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-11-26T12:13:02.197Z",
+    "updatedAt": "2026-11-26T14:08:17.209Z"
+  },
+  {
+    "id": "music-mwx5zhhm-0o6m",
+    "title": "MAC VAN QUY KY (莫問歸期) ",
+    "artists": "BUOGS X REVIX",
+    "audio": "/media/music/audio/fce16cff-ed48-4a34-b61a-d35a44c3ee57.mp3",
+    "cover": "/media/music/covers/82ce9752-0b3d-450d-872f-b2c5d4992839.webp",
+    "tags": [
+      "vinahouse",
+      "remix"
+    ],
+    "publishDate": "2026-11-26",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-11-26T06:21:22.378Z",
+    "updatedAt": "2026-11-26T06:21:22.378Z"
+  },
+  {
+    "id": "music-mwvwq14u-lczh",
+    "title": "LA LA ON MY MIND",
+    "artists": "BUOGS x REVIX",
+    "audio": "/media/music/audio/a11b09e6-e46a-4cbb-a052-33ec36e418ba.mp3",
+    "cover": "/media/music/covers/02e2495c-fee3-4084-888f-8265999c60a1.webp",
+    "tags": [
+      "remix",
+      "vinahouse"
+    ],
+    "publishDate": "2026-11-25",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-11-25T09:14:18.558Z",
+    "updatedAt": "2026-11-25T09:14:18.558Z"
+  },
+  {
+    "id": "music-mwsx92we-hw9k",
+    "title": "YOU SPIN ME ROUND X CAN IT BELIEVE- BUOGS",
+    "artists": "BUOGS",
+    "audio": "/media/music/audio/a6da2c00-6da3-47a8-b5f0-871faccf075c.mp3",
+    "cover": "/media/music/covers/562b50b3-5e12-4d81-a192-999b2fd7945a.webp",
+    "tags": [
+      "vinahouse",
+      "remix"
+    ],
+    "publishDate": "2026-11-23",
+    "featured": true,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-11-23T07:05:48.751Z",
+    "updatedAt": "2026-11-23T08:43:32.686Z"
+  },
+  {
+    "id": "music-mw971a9t-hhdw",
+    "title": "CÔ GÁI PHƯƠNG XA (姑娘在远方)",
+    "artists": "BUOGS X FENIX",
+    "audio": "/media/music/audio/2a7e5953-848f-4864-acd6-6831075d8fc8.mp3",
+    "cover": "/media/music/covers/38787afb-0f66-4498-a830-684eebf006fc.webp",
+    "tags": [
+      "vinahouse",
+      "remix"
+    ],
+    "publishDate": "2026-11-09",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-11-09T11:44:17.729Z",
+    "updatedAt": "2026-11-26T06:23:23.674Z"
+  },
+  {
+    "id": "music-mw39n06b-bmrw",
+    "title": "KẺ SAY TÌNH 2 (VOCAL NỮ)",
+    "artists": "BUOGS X REVIX",
+    "audio": "/media/music/audio/28cb5f89-129b-4926-88e4-07ab0c88cf27.mp3",
+    "cover": "/media/music/covers/fd220ceb-8d19-42df-856d-c04e1476bba0.webp",
+    "tags": [
+      "vietmix",
+      "remix",
+      "vinahouse"
+    ],
+    "publishDate": "2026-11-05",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-11-05T08:10:33.251Z",
+    "updatedAt": "2026-11-05T08:10:52.157Z"
+  },
+  {
+    "id": "music-mvnkece6-gvsm",
+    "title": "I CAN FEEL",
+    "artists": "BUOGS X REVIX",
+    "audio": "/media/music/audio/c02cb033-22c5-40bf-ac19-9df97327a511.mp3",
+    "cover": "/media/music/covers/926d98dc-0ab2-40fd-a2f4-b7213903643c.webp",
+    "tags": [
+      "vinatrance",
+      "remix"
+    ],
+    "publishDate": "2026-10-25",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-10-25T08:27:26.142Z",
+    "updatedAt": "2026-10-25T08:27:26.142Z"
+  },
+  {
+    "id": "music-mvnh7a3f-zgvw",
+    "title": "DỪNG LẠI Ở ĐÂY THÔI",
+    "artists": "BUOGS X NAVY",
+    "audio": "/media/music/audio/d2b390c9-b7c1-4b48-837b-83821dd92dc8.mp3",
+    "cover": "/media/music/covers/f3ea29bd-614a-4629-86d1-443e1dab1f3e.webp",
+    "tags": [
+      "vinahouse",
+      "vinatrance",
+      "vietmix"
+    ],
+    "publishDate": "2026-10-25",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-10-25T06:57:57.723Z",
+    "updatedAt": "2026-10-25T06:58:13.113Z"
+  },
+  {
+    "id": "music-mvnh4gkh-lzqw",
+    "title": "MY EVERYTHING",
+    "artists": "BUOGS X ZENO",
+    "audio": "/media/music/audio/632116c9-c5cf-4347-aeaa-80491dccf5a7.mp3",
+    "cover": "/media/music/covers/50c9214e-c8f9-4106-b899-23c1cbaac878.webp",
+    "tags": [
+      "vinahouse",
+      "remix",
+      "vietmix"
+    ],
+    "publishDate": "2026-10-25",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-10-25T06:55:46.145Z",
+    "updatedAt": "2026-10-25T06:55:46.145Z"
+  },
+  {
+    "id": "music-mvnh2d24-7u67",
+    "title": "MOVE YOUR BODY",
+    "artists": "BUOGS X TRX",
+    "audio": "/media/music/audio/e007d69d-d6a2-407d-a8cd-ac1a07bef9c2.mp3",
+    "cover": "/media/music/covers/b05c12f1-7211-412f-acde-e9fe3eeb80a8.webp",
+    "tags": [
+      "vinahouse",
+      "remix"
+    ],
+    "publishDate": "2026-10-25",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-10-25T06:54:08.284Z",
+    "updatedAt": "2026-11-20T12:58:28.324Z"
+  },
+  {
+    "id": "music-mvnh0dgp-hxpi",
+    "title": "IN THE ARMY NOW",
+    "artists": "BUOGS X BEE",
+    "audio": "/media/music/audio/17f0ce7b-1247-454b-bd79-256bb8f61df3.mp3",
+    "cover": "/media/music/covers/3580c4c1-2c1a-40f2-a0fd-8f66f7e0f7bb.webp",
+    "tags": [
+      "vinahouse",
+      "remix"
+    ],
+    "publishDate": "2026-10-25",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-10-25T06:52:35.497Z",
+    "updatedAt": "2026-10-25T06:52:35.497Z"
+  },
+  {
+    "id": "music-mvngvwmr-ixan",
+    "title": "MR CHARMING",
+    "artists": "BUOGS X NAVY",
+    "audio": "/media/music/audio/97d21b28-6633-4a10-95a8-de8a3b01cf7a.mp3",
+    "cover": "/media/music/covers/d1cfdcf8-346b-4602-8cdf-1e4f1c235665.webp",
+    "tags": [
+      "vinahouse",
+      "remix"
+    ],
+    "publishDate": "2026-10-25",
+    "featured": false,
+    "published": true,
+    "sortOrder": 0,
+    "isDownloadable": true,
+    "createdAt": "2026-10-25T06:49:06.997Z",
+    "updatedAt": "2026-10-25T06:49:06.997Z"
+  },
+  {
     "id": "music-mvdkgsbu-h1s6",
-    "title": "KẺ SAY TÌNH 2",
+    "title": "KẺ SAY TÌNH 1",
     "artists": "BUOGS X REVIX",
     "audio": "/media/music/audio/f48f12b7-5cb9-4481-8015-8247bf4acc11.mp3",
     "cover": "/media/music/covers/5538f539-3a53-46af-a5e2-5179313eeea8.webp",
@@ -16,7 +271,7 @@
     "sortOrder": 0,
     "isDownloadable": true,
     "createdAt": "2026-10-18T08:31:38.346Z",
-    "updatedAt": "2026-10-18T08:31:38.346Z"
+    "updatedAt": "2026-11-05T08:09:45.610Z"
   },
   {
     "id": "music-mvdkefum-u08g",
@@ -92,7 +347,7 @@
     "sortOrder": 0,
     "isDownloadable": true,
     "createdAt": "2026-10-10T14:57:09.792Z",
-    "updatedAt": "2026-10-10T14:57:09.792Z"
+    "updatedAt": "2026-11-23T08:43:30.342Z"
   },
   {
     "id": "music-mtfpo0as-66gu",
@@ -131,25 +386,6 @@
     "type": "free",
     "createdAt": "2026-08-18T11:56:09.595Z",
     "updatedAt": "2026-08-18T11:56:09.595Z"
-  },
-  {
-    "id": "music-msylagqv-u7t3",
-    "title": "MY EVERYTHING",
-    "artists": "BUOGS X ZENO",
-    "audio": "/media/music/audio/722d646c-87cf-4c64-bd75-b8110efb275c.mp3",
-    "cover": "/media/music/covers/0eb7d64b-1a06-4c69-a024-1e6ad7c696b4.webp",
-    "tags": [
-      "vinahouse",
-      "remix",
-      "vietmix"
-    ],
-    "publishDate": "2026-08-18",
-    "featured": false,
-    "published": true,
-    "sortOrder": 0,
-    "createdAt": "2026-08-18T11:38:45.703Z",
-    "updatedAt": "2026-08-26T09:13:20.196Z",
-    "isDownloadable": true
   },
   {
     "id": "music-msyl83p9-07ka",
@@ -202,7 +438,8 @@
     "published": true,
     "sortOrder": 0,
     "createdAt": "2026-08-18T11:23:56.642Z",
-    "updatedAt": "2026-08-18T11:23:56.642Z"
+    "updatedAt": "2026-10-30T08:43:16.039Z",
+    "isDownloadable": true
   },
   {
     "id": "music-msykpx51-5mtd",
@@ -346,11 +583,11 @@
       "remix"
     ],
     "publishDate": "2026-08-18",
-    "featured": true,
+    "featured": false,
     "published": true,
     "sortOrder": 0,
     "createdAt": "2026-08-18T11:14:50.531Z",
-    "updatedAt": "2026-08-26T14:57:41.350Z",
+    "updatedAt": "2026-10-25T07:03:33.239Z",
     "isDownloadable": true
   },
   {
@@ -387,7 +624,8 @@
     "published": true,
     "sortOrder": 0,
     "createdAt": "2026-08-17T10:02:51.679Z",
-    "updatedAt": "2026-08-18T11:14:59.219Z"
+    "updatedAt": "2026-11-20T12:58:56.233Z",
+    "isDownloadable": true
   },
   {
     "id": "music-msx1tiws-ctn1",

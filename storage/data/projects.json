@@ -373,5 +373,27 @@
     "sortOrder": 1,
     "createdAt": "2026-10-12T08:12:21.201Z",
     "updatedAt": "2026-10-12T08:13:09.920Z"
+  },
+  {
+    "id": "project-mvnhe6zy-wo5g",
+    "slug": "ngay-con-doi-muoi",
+    "title": "NGÀY CÒN ĐÔI MƯƠI",
+    "thumbnail": "/media/projects/images/1d83bb4b-f36e-4cab-8af4-cb7b8f57664f.webp",
+    "demoAudio": "/media/projects/audio/e46a85c6-2aef-4321-a06f-52dbb0bf4ffb.mp3",
+    "tags": [
+      "vinahouse",
+      "flp",
+      "project"
+    ],
+    "bpm": 140,
+    "price": null,
+    "priceText": "3499K",
+    "shortDescription": "SIZE: 140MB\nFULL MASTER",
+    "content": "SIZE: 140MB\nFULL MASTER",
+    "featured": false,
+    "published": true,
+    "sortOrder": 1,
+    "createdAt": "2026-10-25T07:03:20.302Z",
+    "updatedAt": "2026-10-30T17:28:13.997Z"
   }
 ]
